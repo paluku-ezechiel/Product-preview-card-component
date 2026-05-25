@@ -1,0 +1,9 @@
+.product-content-elem{
+    flex-direction: column;
+}
+
+.product-content-img{
+    background: url(../images/image-product-mobile.jpg) center center/cover;
+    min-height: 240px;
+    width: 100%;
+}

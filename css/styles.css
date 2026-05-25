@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Green-500: hsl(158, 36%, 37%);
+  --Green-700: hsl(158, 42%, 18%);
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+/* color */
+  font-size: 14px;
+}
+
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--Cream);
+}
+
+.container{
+    padding: 1rem;
+}
+
+.product-content {
+  display: flex;
+  flex-flow: row nowrap;
+  max-width: 600px;
+  background: var(--White);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.product-content-img {
+  flex: 1;
+  background: url(../images/image-product-desktop.jpg) center center/cover;
+}
+
+.product-content-text {
+  flex: 1;
+  padding: 2rem;
+}
+
+.text-gros {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--Grey);
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.product-content-text h2 {
+  font-size: 2.2rem;
+  font-family: "Fraunces", serif;
+  line-height: 3rem;
+  padding-bottom: 2rem;
+  color: var(--Black);
+}
+
+.product-content-text p {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  padding-bottom: 1rem;
+  color: var(--Grey);
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+.price{
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-right: 1rem;
+    color: var(--Green-500);
+    font-family: "Fraunces", serif;
+}
+
+.price-throu{
+    text-decoration: line-through;
+    color: var(--Grey);
+}
+
+.btn-cart{
+    display: block;
+    padding: 0.8rem 0;
+    min-width: 100%;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--White);
+    background: var(--Green-500);
+    transition: background 0.2s ease;
+}
+
+.btn-cart:hover{
+    background: var(--Green-700);
+}
+
+.btn-cart i{
+    margin-right: 5px;
+}
+
+.product-content-elem {
+  display: flex;
+  flex-flow: row nowrap;
+  max-width: 700px;
+}
+
+
+.product-content-img img {
+  max-width: 100%;
+}
+
+
+
+
+
+
+
+
